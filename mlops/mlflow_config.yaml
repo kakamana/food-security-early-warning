@@ -1,0 +1,8 @@
+experiment_name: "food_security_early_warning_v1"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "18_societal_planetary"
+  project_id: "125"
+  signals: "fao_price,modis_ndvi,era5_climate,acled_conflict"
